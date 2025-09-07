@@ -1,0 +1,6 @@
+@AZ_AI_Language_QnA_HostAddress = http://localhost:5296
+
+GET {{AZ_AI_Language_QnA_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
